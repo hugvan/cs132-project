@@ -107,7 +107,7 @@
       mwPWith: 0.949,
       stamp: '83.3% OF VOLUME, p = 0.949',
       stampTone: 'neutral',
-      note: 'Handles 12,219 of 14,668 public 2025 filings (83.3%), posts a 1.16 d weighted median first reply, and shows no evidence that faster replies help closed requests succeed (p = 0.949).'
+      note: 'Handles 12,219 of 14,668 public 2025 filings (83.3%), posts a 1.16 d weighted median first reply, and has a within-group response-time rank comparison of p = 0.949 among closed requests with replies.'
     },
     {
       id: 'GOCC',

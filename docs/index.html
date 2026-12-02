@@ -12,8 +12,8 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Public+Sans:ital,wght@0,400;0,600;0,700;1,400&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,700;1,8..60,400&display=swap">
-  <link rel="stylesheet" href="assets/styles.css?v=20261113q">
-  <script src="assets/app.js?v=20261113q" defer></script>
+  <link rel="stylesheet" href="assets/styles.css?v=20261202a">
+  <script src="assets/app.js?v=20261202a" defer></script>
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to main content</a>
@@ -28,12 +28,13 @@
         </span>
       </a>
       <nav aria-label="Main navigation">
-        <a href="#intro">Request Lifecycle</a>
+        <a href="#intro">Lifecycle</a>
         <a href="#pick">Agency Explorer</a>
         <a href="#dashboard">Analysis</a>
         <a href="#nutshell">Nutshell</a>
         <a href="#methodology">Methodology</a>
-        <a href="#conclusion">Action</a>
+        <a href="#discussion">Discussion</a>
+        <a href="#conclusion">Conclusion</a>
         <a href="#team">Team</a>
       </nav>
     </div>
@@ -46,7 +47,7 @@
         <div class="cover-lead">
           <h1 id="title">Who gets<br>an answer?</h1>
           <p class="lead-thesis">A fast reply is not a yes.</p>
-          <p class="lead-copy">An empirical audit of first-response times and final outcomes across 14,668 public Philippine eFOI requests filed in 2025. Agencies often post an initial reply in under two days—yet speed has no detectable link to whether a closed request actually succeeds.</p>
+          <p class="lead-copy">An audit of first-response times and observed outcomes for public Philippine eFOI requests filed in 2025. We compare agency groups using 14,668 listing records and 1,641 sampled timelines, and examine whether successful closed requests tend to receive faster first replies.</p>
           <div class="cover-actions">
             <a class="btn-primary" href="#pick">
               <span>Inspect an Agency Group</span>
@@ -111,8 +112,8 @@
           </article>
 
           <article class="step" id="step-4" data-step="4">
-            <h3>Fast acknowledgments do not predict successful disclosure.</h3>
-            <p>Among 1,387 closed sampled requests with a recorded reply, weighted medians are 1.51 days for successful outcomes and 1.01 days for unsuccessful ones (weighted Mann–Whitney permutation p = 0.989). A fast first response only starts the clock; it does not mean the agency said yes.</p>
+            <h3>The comparison did not detect faster replies for successful requests.</h3>
+            <p>Among 1,387 closed sampled requests with a recorded reply, weighted medians are 1.51 days for successful outcomes and 1.01 days for unsuccessful ones (weighted Mann–Whitney permutation p = 0.989). This comparison does not establish that response speed and success are unrelated, or that the first message contained the requested information.</p>
           </article>
         </div>
 
@@ -161,7 +162,7 @@
                 <circle cx="210" cy="426" r="8" fill="#1c1246" stroke="#1D4ED8" stroke-width="3"></circle>
                 <rect x="234" y="396" width="298" height="62" rx="3" fill="#1c1246"></rect>
                 <text x="248" y="419" class="svg-mono-inv">5. Observed outcome (29 Sept)</text>
-                <text x="248" y="440" class="svg-body-inv">Speed vs. success: p = 0.989 (no link found)</text>
+                <text x="248" y="440" class="svg-body-inv">Speed vs. success: p = 0.989 (fail to reject H₀)</text>
               </g>
             </svg>
           </div>
@@ -373,7 +374,7 @@
           <article class="question-card" data-stamp-target>
             <div class="question-top">
               <span class="question-num">RQ3</span>
-              <span class="stamp stamp-neutral scroll-stamp">NO LINK FOUND, p = 0.99</span>
+              <span class="stamp stamp-neutral scroll-stamp">FAIL TO REJECT H₀, p = 0.99</span>
             </div>
             <h3>Among closed requests, are faster first responses linked to a successful outcome?</h3>
             <p class="hyp-line"><strong>H₀:</strong> First-response time is not related to the outcome of a closed request.</p>
@@ -671,13 +672,14 @@
         </div>
 
         <div class="process-col">
-          <h3>Limitations &amp; interpretive guardrails</h3>
+          <h3>Coverage and measurement notes</h3>
           <ul class="guardrail-list">
             <li><strong>90-day March–June portal gap:</strong> Zero public requests appear from March 20 to June 18, 2025 (Q2 holds 324 late-June filings vs. 4,701 in Q1, 4,902 in Q3, 4,741 in Q4), limiting quarter comparisons.</li>
             <li><strong>22 vanished detail pages:</strong> 20 in LEA Q1 and 2 in NGA Q1 disappeared from public view; 77.3% of those lost pages had unsuccessful listing statuses compared to 41.1% in the LEA Q1 frame.</li>
             <li><strong>Calendar days vs. EO 2 standard:</strong> First-message calendar times do not directly test compliance with EO No. 2’s 15-working-day limit, and a first message may be only an acknowledgment.</li>
             <li><strong>Observation cutoff &amp; non-causality:</strong> Statuses were observed September 29, 2026 (late-2025 filings had less time to close), and correlation between speed and outcome does not prove causation.</li>
           </ul>
+          <p class="methodology-extension-link"><a href="#future-work">Read the limitations and proposed research extensions</a>.</p>
         </div>
       </div>
 
@@ -712,28 +714,104 @@
       </details>
     </section>
 
+    <section id="discussion" class="interpretation-section" aria-labelledby="discussion-title">
+      <div class="section-ledger-head">
+        <h2 id="discussion-title">Discussion</h2>
+      </div>
+      <p class="interpretation-intro">We examined first-response times, observed outcomes, and the relationship between them. Together, the results describe different aspects of access to information: whether an agency posts a message, how long that first message takes, and whether the request is recorded as successful. These measures need to be read together.</p>
+      <nav class="interpretation-links" aria-label="Interpretation sections">
+        <a href="#future-work">Limitations and future work</a>
+        <a href="#conclusion">Conclusion and recommendations</a>
+      </nav>
+
+      <article class="discussion-block" aria-labelledby="discussion-rq1">
+        <div class="discussion-label"><span class="discussion-rq">RQ1</span><h3 id="discussion-rq1">First response and nonresponse</h3></div>
+        <div class="discussion-copy">
+          <p>Among requests with a recorded reply, the weighted median ranged from 0.56 calendar days for law enforcement to 4.68 days for local governments. The Kruskal–Wallis comparison also found differences in response-time ranks across agency groups. This supports describing differences in how quickly the groups first respond, within the limits of the sample and test.</p>
+          <p>The median alone leaves out requests without a recorded agency message. Water districts had a weighted median of 1.12 days among replied requests, while 26.1% of their sampled requests had no recorded reply. A short median therefore does not describe every requester’s experience. We cannot determine from these figures whether differences arise from staffing, request complexity, portal practices, or other agency characteristics.</p>
+        </div>
+      </article>
+
+      <article class="discussion-block" aria-labelledby="discussion-rq2">
+        <div class="discussion-label"><span class="discussion-rq">RQ2</span><h3 id="discussion-rq2">Observed success proportions</h3></div>
+        <div class="discussion-copy">
+          <p>In the full listing frame, combined successful and partially successful outcomes ranged from 33.1% for water districts to 74.9% for local governments. These proportions include open and referred requests in the denominator. They describe recorded outcomes as of September 29, 2026, rather than the eventual success of every request.</p>
+          <p>The chi-square comparison gave a small p-value, but Cramér’s V was 0.096. There are observable group differences, while the overall association is weak. This result does not establish that agency type determines success. Request topics, complexity, and differences in follow-up time may contribute to the pattern. The closed-only check also changes the proportions and some rankings, so the denominator matters when comparing groups.</p>
+        </div>
+      </article>
+
+      <article class="discussion-block" aria-labelledby="discussion-rq3">
+        <div class="discussion-label"><span class="discussion-rq">RQ3</span><h3 id="discussion-rq3">First-response time and outcome</h3></div>
+        <div class="discussion-copy">
+          <p>Among the 1,387 closed sampled requests with recorded replies, the weighted pairwise comparison was approximately 0.500, with permutation p = 0.989. Neither successful nor unsuccessful requests consistently had longer first-response times in this comparison. We therefore found no evidence of the predicted tendency for successful requests to receive faster first replies.</p>
+          <p>This is not proof that response speed and success are unrelated. The test targets a pairwise ordering tendency, excludes requests without a reply time, and depends on the assumptions described below. It also cannot tell whether the first message contained the requested information. The water-district sensitivity check changes when closed requests without replies are ranked last, showing why exclusions and assumptions deserve attention; that subgroup finding remains exploratory.</p>
+        </div>
+      </article>
+
+      <article class="discussion-block" aria-labelledby="discussion-implications">
+        <div class="discussion-label"><h3 id="discussion-implications">Implications for access to information</h3></div>
+        <div class="discussion-copy">
+          <p>For someone requesting records for research, public services, or civic oversight, an acknowledgment may leave the original information need unresolved. The distinction between first contact and a recorded outcome is therefore relevant to the project’s SDG 16 focus on public access to information and accountable institutions.</p>
+          <p>Our findings support reporting response time alongside nonresponse and outcomes. They do not measure requester satisfaction, the usefulness of the information released, or the reasons for denial. Recommendations below concern monitoring and record keeping; they are not estimates of how a particular requester’s next application will turn out.</p>
+        </div>
+      </article>
+    </section>
+
+    <section id="future-work" class="interpretation-section" aria-labelledby="future-work-title">
+      <div class="section-ledger-head">
+        <h2 id="future-work-title">Limitations and future work</h2>
+      </div>
+      <p class="interpretation-intro">These limitations define what the current results can support. Each also identifies a concrete extension of the study.</p>
+      <div class="extension-grid">
+        <article class="extension-card">
+          <h3>Coverage gaps and unavailable pages</h3>
+          <p>The listing frame has a 90-day filing gap, and 22 sampled detail pages were unavailable. Their observed listing statuses suggest the missing pages are not a neutral slice of the sample. Reweighting collected requests cannot recover their unobserved reply histories.</p>
+          <p><strong>Next step.</strong> Ask the portal administrators to verify the gap, document any recovered records, and report how response-time summaries change under plausible assumptions about unavailable pages.</p>
+        </article>
+        <article class="extension-card">
+          <h3>Follow-up time and unanswered requests</h3>
+          <p>Requests filed at different points in 2025 had different amounts of time to close before collection. Restricting RQ3 to closed requests with replies can also select a different set of requests from those still open or unanswered.</p>
+          <p><strong>Next step.</strong> Revisit the same requests at fixed intervals and compare outcomes after a common follow-up period. Track unresolved requests explicitly rather than treating their missing reply times as zero or assuming that they will never receive a reply.</p>
+        </article>
+        <article class="extension-card">
+          <h3>What the messages and statuses mean</h3>
+          <p>A first message may only acknowledge receipt, and a successful portal status does not independently establish that the information met the requester’s needs. The combined success category also includes partial disclosures. First-message calendar time is not a direct measure of working-day compliance.</p>
+          <p><strong>Next step.</strong> Validate a sample of substantive responses and distinguish acknowledgment, access decision, and information delivery. Compare full success with partial success, and record the receipt dates and relevant working-day calendar before assessing deadlines.</p>
+        </article>
+        <article class="extension-card">
+          <h3>Sampling design and agency dependence</h3>
+          <p>The response-time tests use unweighted observations, whereas the descriptive medians are weighted. Requests within the same agency may be related. The pooled RQ3 permutation also assumes labels can be exchanged across sampled requests; weights alone do not establish that assumption.</p>
+          <p><strong>Next step.</strong> Use an analysis that accounts for agency clustering and the stratified sample, and report uncertainty around the main estimates. Examine whether the comparisons change after accounting for filing period and validated request topic, rather than attributing differences to agency group alone.</p>
+        </article>
+        <article class="extension-card">
+          <h3>Public portal records and wider access</h3>
+          <p>The frame covers requests publicly listed on eFOI. It does not represent requests through every channel, records that were never public, or people who did not file. The study also does not measure the costs or benefits of obtaining information.</p>
+          <p><strong>Next step.</strong> Compare portal records with other documented request channels and collect requester feedback with appropriate privacy safeguards. This would help assess whether the observed service measures reflect access to usable information.</p>
+        </article>
+      </div>
+    </section>
+
     <section id="conclusion" class="conclusion-section" aria-labelledby="conclusion-title">
       <div class="section-ledger-head">
-        <h2 id="conclusion-title">Conclusions &amp; call to action</h2>
+        <h2 id="conclusion-title">Conclusion and recommendations</h2>
       </div>
-
-      <p class="conclusion-lead">Measuring 14,668 requests shows that Philippine eFOI responsiveness cannot be judged by first-reply speed alone: agencies frequently reply within 48 hours, yet success rates differ across groups and silence concentrates sharply in Water Districts. Each group of actors has a specific lever grounded in this record:</p>
-
+      <p class="conclusion-lead">The study describes 14,668 public eFOI requests filed in 2025 and a stratified sample of 1,641 request timelines. Agency groups differed in first-response times and observed success proportions. However, a short median wait among replied requests can coexist with substantial nonresponse, and the exploratory comparison of closed requests with replies did not detect a tendency for successful requests to receive faster first responses.</p>
+      <p class="conclusion-lead">First-response time is therefore one part of the record. Assessing access to information also requires attention to unanswered requests, partial disclosure, and the content of the response. The following actions follow from those measurement limits and observed patterns.</p>
       <div class="cta-grid">
         <article class="cta-card">
-          <h3>Track fulfillment, not just the first ping</h3>
-          <p class="cta-role">For requesters &amp; citizens</p>
-          <p>Do not treat a rapid 1-day acknowledgment as approval—speed does not predict a yes (p = 0.989). Log your filing timestamp, track EO No. 2’s 15-working-day response and appeal windows directly, and anticipate higher silence when filing with Water Districts (26.1% no recorded reply).</p>
+          <h3>Keep a record of the response and the information received</h3>
+          <p class="cta-role">For requesters and citizens</p>
+          <p>Retain the request identifier, filing date, agency messages, and any information supplied. Check whether a message acknowledges receipt, communicates a decision, or provides records. Use the agency’s published procedures for follow-up; the study’s group averages cannot establish the outcome or deadline of an individual request.</p>
         </article>
         <article class="cta-card">
-          <h3>Audit silence, vanished records, and the Q2 gap</h3>
-          <p class="cta-role">For FOI-PMO &amp; agencies</p>
-          <p>Investigate the 90-day March 20 – June 18, 2025 public listing gap and why 20 sampled LEA Q1 pages disappeared from public view (77.3% unsuccessful at listing). Prioritize Water District support: all 20 closed Water District requests with no reply ended unsuccessful (p = 0.0164 exploratory subgroup check).</p>
+          <h3>Report response times together with unresolved outcomes</h3>
+          <p class="cta-role">For FOI-PMO and agencies</p>
+          <p>Publish first-response measures alongside nonresponse, open requests, and full versus partial success. Review the water-district requests without recorded replies and investigate the coverage gap and unavailable pages. Distinguishing these records would help clarify where requests remain unresolved, without using first-reply speed as a substitute for disclosure.</p>
         </article>
         <article class="cta-card">
-          <h3>Weight strata and never zero out silence</h3>
+          <h3>Make the comparison and its limits explicit</h3>
           <p class="cta-role">For civic researchers</p>
-          <p>National agencies account for 83.3% of 2025 filings (12,219 of 14,668) but 18.2% of the stratified sample. Always apply <code>collected_weights</code> for population totals, leave blank <code>first_response_days</code> un-imputed, and test both all-request and closed-only denominators.</p>
+          <p>State the population, denominator, observation date, and weighting method for every estimate. Preserve missing response times and distinguish exploratory subgroup findings from the main comparisons. Further research should test whether the patterns persist under common follow-up periods and methods that account for the sampling design and agency dependence.</p>
         </article>
       </div>
     </section>

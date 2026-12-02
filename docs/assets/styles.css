@@ -3157,3 +3157,159 @@ footer a:visited {
 .ticket-body {
   will-change: transform, clip-path;
 }
+
+/* Interpretation: reading-length prose within the existing dossier layout. */
+.masthead nav {
+  flex-wrap: wrap;
+  justify-content: flex-end;
+}
+@media (min-width: 1181px) {
+  .masthead nav {
+    gap: .85rem;
+  }
+}
+@media (max-width: 1020px) {
+  .masthead nav {
+    justify-content: flex-start;
+  }
+}
+.interpretation-section {
+  padding: 2.5rem 0 3rem;
+  border-top: 1px solid var(--color-line);
+}
+.interpretation-intro {
+  max-width: 76ch;
+  margin: 0 0 1.5rem;
+  font-size: var(--16px);
+  line-height: 1.65;
+}
+.interpretation-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .75rem 1.5rem;
+  margin-bottom: 1.75rem;
+  font-size: var(--14px);
+}
+.discussion-block {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 2.7fr);
+  gap: 2rem;
+  padding: 1.75rem 0;
+  border-top: 1px solid var(--color-line);
+}
+.discussion-rq {
+  display: block;
+  margin-bottom: .65rem;
+  color: var(--color-accent-purple);
+  font-size: var(--14px);
+  font-weight: 700;
+}
+.discussion-label h3,
+.extension-card h3 {
+  margin: 0 0 .85rem;
+  font-family: var(--serif);
+  font-size: var(--24px);
+  line-height: 1.2;
+}
+.discussion-copy p {
+  margin: 0 0 1rem;
+  max-width: 75ch;
+  font-size: var(--16px);
+  line-height: 1.65;
+}
+.discussion-copy p:last-child,
+.extension-card p:last-child {
+  margin-bottom: 0;
+}
+.extension-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1.25rem;
+}
+.extension-card {
+  padding: 1.5rem;
+  border: 1px solid var(--color-line);
+  border-radius: var(--border-radius);
+  background: var(--color-tan-tint);
+}
+.extension-card:last-child {
+  grid-column: 1 / -1;
+  max-width: 100%;
+}
+.extension-card p {
+  max-width: 85ch;
+  margin: 0 0 1rem;
+  font-size: var(--16px);
+  line-height: 1.65;
+}
+.methodology-extension-link {
+  margin: 1rem 0 0;
+  font-size: var(--14px);
+}
+#conclusion .conclusion-lead,
+#conclusion .cta-card p {
+  line-height: 1.65;
+}
+#conclusion .cta-card p:not(.cta-role) {
+  font-size: var(--16px);
+}
+@media (max-width: 760px) {
+  .discussion-block,
+  .extension-grid {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 1rem;
+  }
+  .interpretation-section {
+    padding: 1.75rem 0 2rem;
+  }
+  .discussion-block {
+    padding: 1.5rem 0;
+  }
+  .extension-card {
+    padding: 1.15rem;
+  }
+}
+@media print {
+  .interpretation-section {
+    padding: 12pt 0;
+  }
+  .interpretation-links {
+    display: none;
+  }
+  .discussion-block,
+  .extension-grid {
+    display: block;
+  }
+  .discussion-block {
+    padding: 10pt 0;
+  }
+  .discussion-label,
+  .extension-card h3 {
+    break-after: avoid;
+  }
+  .discussion-label h3,
+  .extension-card h3 {
+    font-size: 13pt;
+  }
+  .discussion-rq {
+    font-size: 9pt;
+    margin-bottom: 4pt;
+  }
+  .interpretation-intro,
+  .discussion-copy p,
+  .extension-card p,
+  #conclusion .conclusion-lead,
+  #conclusion .cta-card p:not(.cta-role) {
+    font-size: 10pt;
+    line-height: 1.45;
+    max-width: none;
+  }
+  .extension-card {
+    padding: 10pt;
+    margin-bottom: 10pt;
+    break-inside: avoid;
+  }
+  #conclusion .cta-grid {
+    grid-template-columns: 1fr !important;
+  }
+}
